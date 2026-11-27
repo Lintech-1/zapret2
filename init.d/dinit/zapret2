@@ -1,0 +1,9 @@
+type = process
+command = /opt/zapret2/init.d/dinit/zapret2-start.sh
+stop-command = /opt/zapret2/init.d/dinit/zapret2-stop.sh
+restart = on-failure
+restart-delay = 5
+restart-limit-interval = 60
+restart-limit-count = 3
+depends-on = network.target
+logfile = /var/log/zapret2.log
